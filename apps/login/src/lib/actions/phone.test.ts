@@ -193,4 +193,19 @@ describe("verifyPhone", () => {
 
     expect(await verifyPhone({ ...context, code: "WRONG" })).toEqual({ error: "errors.couldNotVerifyCode" });
   });
+
+  // e.g. after going back in the browser, the code can't be used a second time
+  test("continues when the phone is already verified", async () => {
+    vi.mocked(zitadel.verifyPhone).mockRejectedValue(new Error("code not found"));
+    storedPhone({ phone: "+41791234567", isVerified: true });
+
+    expect(await verifyPhone({ ...context, code: "ABC123" })).toEqual({ redirect: `/otp/sms/set?${params}` });
+  });
+
+  test("still reports the wrong code when the phone can't be loaded", async () => {
+    vi.mocked(zitadel.verifyPhone).mockRejectedValue(new Error("invalid code"));
+    vi.mocked(zitadel.getUserByID).mockRejectedValue(new Error("unavailable"));
+
+    expect(await verifyPhone({ ...context, code: "WRONG" })).toEqual({ error: "errors.couldNotVerifyCode" });
+  });
 });

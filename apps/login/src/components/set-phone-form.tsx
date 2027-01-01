@@ -95,7 +95,7 @@ export function SetPhoneForm({
               ))}
             </select>
             {/* the arrow of the forms plugin is a data: image, which the Content-Security-Policy blocks */}
-            <ChevronDownIcon className="pointer-events-none absolute top-[12px] right-3 h-4 w-4 text-gray-500" />
+            <ChevronDownIcon className="pointer-events-none absolute top-[12px] right-3 h-4 w-4" />
           </span>
         </label>
 

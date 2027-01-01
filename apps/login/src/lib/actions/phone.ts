@@ -156,13 +156,20 @@ export async function verifyPhone(
     return authorized;
   }
   const { serviceConfig, userId } = authorized;
+  const next = { redirect: `/otp/sms/set?${phoneSetupParams(command)}` };
 
   try {
     await zitadelVerifyPhone({ serviceConfig, userId, verificationCode: command.code });
   } catch (error) {
+    // a code only works once: going back after the verification and submitting it again must not end in an error
+    const phone = await getHumanPhone(serviceConfig, userId).catch(() => undefined);
+    if (phone?.isVerified) {
+      return next;
+    }
+
     logger.warn("Could not verify phone", { error });
     return { error: t("errors.couldNotVerifyCode") };
   }
 
-  return { redirect: `/otp/sms/set?${phoneSetupParams(command)}` };
+  return next;
 }
