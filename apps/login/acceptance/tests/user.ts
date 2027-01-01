@@ -10,7 +10,7 @@ export interface userProps {
   organization: string;
   password: string;
   passwordChangeRequired?: boolean;
-  phone: string;
+  phone?: string;
   isPhoneVerified?: boolean;
 }
 

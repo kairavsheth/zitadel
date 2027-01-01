@@ -1,3 +1,4 @@
+import { faker } from "@faker-js/faker";
 import { Authenticator } from "@otplib/core";
 import { createDigest, createRandomBytes } from "@otplib/plugin-crypto";
 import { keyDecoder, keyEncoder } from "@otplib/plugin-thirty-two"; // use your chosen base32 plugin
@@ -38,8 +39,38 @@ export async function addUser(props: userProps) {
   if (!props.isPhoneVerified) {
     delete body.phone.isVerified;
   }
+  if (!props.phone) {
+    delete body.phone;
+  }
 
   return await listCall(`${process.env.ZITADEL_API_URL}/v2/users/human`, body);
+}
+
+/** Adds an organization that enforces multifactor with the given second factors, so that other tests are not affected. */
+export async function addOrganizationWithForcedMFA(secondFactors: string[]): Promise<string> {
+  const { organizationId } = await listCall(`${process.env.ZITADEL_API_URL}/v2/organizations`, {
+    name: `forced-mfa-${faker.string.uuid()}`,
+  });
+  await listCall(
+    `${process.env.ZITADEL_API_URL}/management/v1/policies/login`,
+    {
+      allowUsernamePassword: true,
+      allowRegister: true,
+      forceMfa: true,
+      secondFactors,
+      passwordCheckLifetime: "864000s",
+      externalLoginCheckLifetime: "864000s",
+      mfaInitSkipLifetime: "0s",
+      secondFactorCheckLifetime: "64800s",
+      multiFactorCheckLifetime: "43200s",
+    },
+    { "x-zitadel-orgid": organizationId },
+  );
+  return organizationId;
+}
+
+export async function removeOrganization(id: string) {
+  await deleteCall(`${process.env.ZITADEL_API_URL}/v2/organizations/${id}`);
 }
 
 export async function removeUserByUsername(username: string) {
@@ -87,10 +118,11 @@ export async function getUserByUsername(username: string): Promise<any> {
   return await listCall(`${process.env.ZITADEL_API_URL}/v2/users`, listUsersBody);
 }
 
-async function listCall(url: string, data: any): Promise<any> {
+async function listCall(url: string, data: any, headers: Record<string, string> = {}): Promise<any> {
   try {
     const response = await axios.post(url, data, {
       headers: {
+        ...headers,
         "Content-Type": "application/json",
         Authorization: `Bearer ${process.env.ZITADEL_ADMIN_TOKEN}`,
       },
