@@ -6,6 +6,7 @@ import { RestartSignIn } from "@/components/restart-sign-in";
 import { Translated } from "@/components/translated";
 import { UserAvatar } from "@/components/user-avatar";
 import { getSessionCookieById } from "@/lib/server/cookies";
+import { phoneSetupParams } from "@/lib/server/phone";
 import { getServiceConfig } from "@/lib/server/service-url";
 import { hasVerifiedPrimaryFactor, loadMostRecentSession } from "@/lib/server/session";
 import {
@@ -126,6 +127,19 @@ export default async function Page(props: { searchParams: Promise<Record<string 
         verifyParams.set("organization", org as string);
       }
       redirect(`/verify?${verifyParams}`);
+    }
+
+    // OTP SMS needs a verified phone number, let the user add one instead of showing an empty page
+    if (!hasVisibleFactor && loginSettings.secondFactors.includes(SecondFactorType.OTP_SMS)) {
+      redirect(
+        `/phone/set?${phoneSetupParams({
+          loginName: sessionWithData.factors.user.loginName,
+          sessionId: sessionWithData.id,
+          requestId,
+          organization: organization ?? sessionWithData.factors.user.organizationId,
+          checkAfter: checkAfter === "true",
+        })}`,
+      );
     }
   }
 

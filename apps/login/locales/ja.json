@@ -273,6 +273,33 @@
       "phoneNotVerified": "SMSによるコードを追加する前に、電話番号を確認してください。"
     }
   },
+  "phone": {
+    "set": {
+      "title": "電話番号を追加",
+      "description": "SMSでコードを受け取るために電話番号を入力してください。",
+      "selectCountry": "国を選択してください",
+      "labels": {
+        "country": "国",
+        "phone": "電話番号"
+      },
+      "required": {
+        "phone": "必須項目です",
+        "country": "国を選択するか、番号を + から入力してください"
+      }
+    },
+    "verify": {
+      "title": "電話番号の確認",
+      "description": "SMSで送信したコードを入力してください。",
+      "changeNumber": "電話番号を変更"
+    },
+    "errors": {
+      "invalidNumber": "有効な電話番号を入力してください。",
+      "alreadyVerified": "電話番号はすでに確認済みです。",
+      "tooManyRequests": "次のコードをリクエストするまで{seconds}秒お待ちください。",
+      "couldNotSendCode": "コードを送信できませんでした。もう一度お試しください。",
+      "couldNotVerifyCode": "コードを確認できませんでした。コードを確認するか、新しいコードをリクエストしてください。"
+    }
+  },
   "passkey": {
     "verify": {
       "title": "パスキーで認証",

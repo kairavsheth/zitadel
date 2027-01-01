@@ -34,6 +34,7 @@ export type Cookie = {
   changeTs: string;
   requestId?: string; // if its linked to an OIDC flow
   otpSmsSentTs?: string; // when the last OTP SMS was requested for this session, enforces the resend cooldown
+  phoneCodeSentTs?: string; // when the last phone verification SMS was requested, separate so that it never delays an OTP SMS
 };
 
 type SessionCookie<T> = Cookie & T;

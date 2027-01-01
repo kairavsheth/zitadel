@@ -280,6 +280,33 @@
       "phoneNotVerified": "Verify your phone number before adding codes via SMS."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Add your phone number",
+      "description": "Enter your phone number to receive a code via SMS.",
+      "selectCountry": "Select a country",
+      "labels": {
+        "country": "Country",
+        "phone": "Phone number"
+      },
+      "required": {
+        "phone": "This field is required",
+        "country": "Select a country or start the number with +"
+      }
+    },
+    "verify": {
+      "title": "Verify your phone number",
+      "description": "Enter the code we sent to your phone via SMS.",
+      "changeNumber": "Change phone number"
+    },
+    "errors": {
+      "invalidNumber": "Enter a valid phone number.",
+      "alreadyVerified": "Your phone number is already verified.",
+      "tooManyRequests": "Please wait {seconds} seconds before requesting another code.",
+      "couldNotSendCode": "Could not send the code. Please try again.",
+      "couldNotVerifyCode": "Could not verify the code. Check it or request a new one."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "Authenticate with a passkey",

@@ -36,6 +36,11 @@
     "resetPassword",
     "sendPassword"
   ],
+  "src/lib/actions/phone.ts": [
+    "resendPhoneCode",
+    "setPhone",
+    "verifyPhone"
+  ],
   "src/lib/actions/register.ts": [
     "registerUser",
     "registerUserAndLinkToIDP"

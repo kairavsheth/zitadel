@@ -280,6 +280,33 @@
       "phoneNotVerified": "Ellenőrizd a telefonszámodat, mielőtt SMS-es kódokat adsz hozzá."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Add meg a telefonszámodat",
+      "description": "Add meg a telefonszámodat, hogy SMS-ben kódot kapj.",
+      "selectCountry": "Válassz országot",
+      "labels": {
+        "country": "Ország",
+        "phone": "Telefonszám"
+      },
+      "required": {
+        "phone": "Ez a mező kötelező",
+        "country": "Válassz országot, vagy kezdd a számot + jellel"
+      }
+    },
+    "verify": {
+      "title": "Igazold a telefonszámodat",
+      "description": "Add meg az SMS-ben küldött kódot.",
+      "changeNumber": "Telefonszám módosítása"
+    },
+    "errors": {
+      "invalidNumber": "Adj meg egy érvényes telefonszámot.",
+      "alreadyVerified": "A telefonszámod már igazolva van.",
+      "tooManyRequests": "Várj {seconds} másodpercet, mielőtt újabb kódot kérsz.",
+      "couldNotSendCode": "Nem sikerült elküldeni a kódot. Próbáld újra.",
+      "couldNotVerifyCode": "Nem sikerült ellenőrizni a kódot. Nézd meg újra, vagy kérj újat."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "Hitelesítés jelkulccsal (Passkey)",

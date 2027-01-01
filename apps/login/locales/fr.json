@@ -280,6 +280,33 @@
       "phoneNotVerified": "Vérifiez votre numéro de téléphone avant d'ajouter des codes par SMS."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Ajoutez votre numéro de téléphone",
+      "description": "Entrez votre numéro de téléphone pour recevoir un code par SMS.",
+      "selectCountry": "Sélectionnez un pays",
+      "labels": {
+        "country": "Pays",
+        "phone": "Numéro de téléphone"
+      },
+      "required": {
+        "phone": "Ce champ est requis",
+        "country": "Sélectionnez un pays ou commencez le numéro par +"
+      }
+    },
+    "verify": {
+      "title": "Vérifiez votre numéro de téléphone",
+      "description": "Entrez le code que nous vous avons envoyé par SMS.",
+      "changeNumber": "Changer de numéro de téléphone"
+    },
+    "errors": {
+      "invalidNumber": "Entrez un numéro de téléphone valide.",
+      "alreadyVerified": "Votre numéro de téléphone est déjà vérifié.",
+      "tooManyRequests": "Veuillez patienter {seconds} secondes avant de demander un autre code.",
+      "couldNotSendCode": "Impossible d'envoyer le code. Veuillez réessayer.",
+      "couldNotVerifyCode": "Impossible de vérifier le code. Contrôlez-le ou demandez-en un nouveau."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "S'authentifier avec une clé d'accès",

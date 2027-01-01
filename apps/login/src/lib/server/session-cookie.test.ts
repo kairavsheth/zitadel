@@ -154,6 +154,16 @@ describe("OTP SMS resend cooldown timestamp", () => {
     expect(writtenSessionCookie().otpSmsSentTs).toBe("999000");
   });
 
+  test("setSessionAndUpdateCookie keeps when a phone code was sent", async () => {
+    await setSessionAndUpdateCookie({
+      recentCookie: { ...recentCookie, phoneCodeSentTs: "999000" },
+      lifetime: {} as any,
+    });
+
+    expect(writtenSessionCookie().phoneCodeSentTs).toBe("999000");
+    expect(writtenSessionCookie()).not.toHaveProperty("otpSmsSentTs");
+  });
+
   test("setSessionAndUpdateCookie does not add a timestamp when no OTP SMS was ever requested", async () => {
     await setSessionAndUpdateCookie({ recentCookie, lifetime: {} as any });
 

@@ -32,6 +32,7 @@ type CustomCookieData = {
   changeTs: string;
   requestId?: string; // if its linked to an OIDC flow
   otpSmsSentTs?: string; // when the last OTP SMS was requested for this session, enforces the resend cooldown
+  phoneCodeSentTs?: string; // when the last phone verification SMS was requested, separate so that it never delays an OTP SMS
 };
 
 const passwordAttemptsHandler = (error: ConnectError | SessionUpdatedError) => {
@@ -270,6 +271,9 @@ export async function setSessionAndUpdateCookie(command: {
             const otpSmsSentTs = command.challenges?.otpSms ? `${Date.now()}` : command.recentCookie.otpSmsSentTs;
             if (otpSmsSentTs) {
               newCookie.otpSmsSentTs = otpSmsSentTs;
+            }
+            if (command.recentCookie.phoneCodeSentTs) {
+              newCookie.phoneCodeSentTs = command.recentCookie.phoneCodeSentTs;
             }
 
             const securitySettings = await getSecuritySettings({ serviceConfig });

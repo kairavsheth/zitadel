@@ -280,6 +280,33 @@
         "phoneNotVerified": "Verifizieren Sie Ihre Telefonnummer, bevor Sie Codes per SMS hinzufügen."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Telefonnummer hinzufügen",
+        "description": "Geben Sie Ihre Telefonnummer ein, um einen Code per SMS zu erhalten.",
+        "selectCountry": "Land auswählen",
+        "labels": {
+          "country": "Land",
+          "phone": "Telefonnummer"
+        },
+        "required": {
+          "phone": "Dieses Feld ist erforderlich",
+          "country": "Wählen Sie ein Land aus oder beginnen Sie die Nummer mit +"
+        }
+      },
+      "verify": {
+        "title": "Telefonnummer verifizieren",
+        "description": "Geben Sie den Code ein, den wir Ihnen per SMS gesendet haben.",
+        "changeNumber": "Telefonnummer ändern"
+      },
+      "errors": {
+        "invalidNumber": "Geben Sie eine gültige Telefonnummer ein.",
+        "alreadyVerified": "Ihre Telefonnummer ist bereits verifiziert.",
+        "tooManyRequests": "Bitte warten Sie {seconds} Sekunden, bevor Sie einen weiteren Code anfordern.",
+        "couldNotSendCode": "Der Code konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+        "couldNotVerifyCode": "Der Code konnte nicht verifiziert werden. Prüfen Sie ihn oder fordern Sie einen neuen an."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "Mit einem Passkey authentifizieren",
@@ -764,6 +791,33 @@
         "couldNotAddSms": "Code via SMS could not be added.",
         "emailNotVerified": "Verify your email address before adding codes via email.",
         "phoneNotVerified": "Verify your phone number before adding codes via SMS."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Add your phone number",
+        "description": "Enter your phone number to receive a code via SMS.",
+        "selectCountry": "Select a country",
+        "labels": {
+          "country": "Country",
+          "phone": "Phone number"
+        },
+        "required": {
+          "phone": "This field is required",
+          "country": "Select a country or start the number with +"
+        }
+      },
+      "verify": {
+        "title": "Verify your phone number",
+        "description": "Enter the code we sent to your phone via SMS.",
+        "changeNumber": "Change phone number"
+      },
+      "errors": {
+        "invalidNumber": "Enter a valid phone number.",
+        "alreadyVerified": "Your phone number is already verified.",
+        "tooManyRequests": "Please wait {seconds} seconds before requesting another code.",
+        "couldNotSendCode": "Could not send the code. Please try again.",
+        "couldNotVerifyCode": "Could not verify the code. Check it or request a new one."
       }
     },
     "passkey": {
@@ -1252,6 +1306,33 @@
         "phoneNotVerified": "Verifica tu número de teléfono antes de añadir códigos por SMS."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Añade tu número de teléfono",
+        "description": "Introduce tu número de teléfono para recibir un código por SMS.",
+        "selectCountry": "Selecciona un país",
+        "labels": {
+          "country": "País",
+          "phone": "Número de teléfono"
+        },
+        "required": {
+          "phone": "Este campo es obligatorio",
+          "country": "Selecciona un país o empieza el número con +"
+        }
+      },
+      "verify": {
+        "title": "Verifica tu número de teléfono",
+        "description": "Introduce el código que te enviamos por SMS.",
+        "changeNumber": "Cambiar número de teléfono"
+      },
+      "errors": {
+        "invalidNumber": "Introduce un número de teléfono válido.",
+        "alreadyVerified": "Tu número de teléfono ya está verificado.",
+        "tooManyRequests": "Espera {seconds} segundos antes de solicitar otro código.",
+        "couldNotSendCode": "No se pudo enviar el código. Inténtalo de nuevo.",
+        "couldNotVerifyCode": "No se pudo verificar el código. Compruébalo o solicita uno nuevo."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "Autenticar con una clave de acceso",
@@ -1736,6 +1817,33 @@
         "couldNotAddSms": "Impossibile aggiungere il codice via SMS.",
         "emailNotVerified": "Verifica il tuo indirizzo email prima di aggiungere codici via email.",
         "phoneNotVerified": "Verifica il tuo numero di telefono prima di aggiungere codici via SMS."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Aggiungi il tuo numero di telefono",
+        "description": "Inserisci il tuo numero di telefono per ricevere un codice via SMS.",
+        "selectCountry": "Seleziona un paese",
+        "labels": {
+          "country": "Paese",
+          "phone": "Numero di telefono"
+        },
+        "required": {
+          "phone": "Questo campo è obbligatorio",
+          "country": "Seleziona un paese o inizia il numero con +"
+        }
+      },
+      "verify": {
+        "title": "Verifica il tuo numero di telefono",
+        "description": "Inserisci il codice che ti abbiamo inviato via SMS.",
+        "changeNumber": "Cambia numero di telefono"
+      },
+      "errors": {
+        "invalidNumber": "Inserisci un numero di telefono valido.",
+        "alreadyVerified": "Il tuo numero di telefono è già verificato.",
+        "tooManyRequests": "Attendi {seconds} secondi prima di richiedere un altro codice.",
+        "couldNotSendCode": "Impossibile inviare il codice. Riprova.",
+        "couldNotVerifyCode": "Impossibile verificare il codice. Controllalo o richiedine uno nuovo."
       }
     },
     "passkey": {
@@ -2224,6 +2332,33 @@
         "phoneNotVerified": "Verifieer je telefoonnummer voordat je codes via sms toevoegt."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Voeg je telefoonnummer toe",
+        "description": "Voer je telefoonnummer in om een code via sms te ontvangen.",
+        "selectCountry": "Selecteer een land",
+        "labels": {
+          "country": "Land",
+          "phone": "Telefoonnummer"
+        },
+        "required": {
+          "phone": "Dit veld is verplicht",
+          "country": "Selecteer een land of begin het nummer met +"
+        }
+      },
+      "verify": {
+        "title": "Verifieer je telefoonnummer",
+        "description": "Voer de code in die we je via sms hebben gestuurd.",
+        "changeNumber": "Telefoonnummer wijzigen"
+      },
+      "errors": {
+        "invalidNumber": "Voer een geldig telefoonnummer in.",
+        "alreadyVerified": "Je telefoonnummer is al geverifieerd.",
+        "tooManyRequests": "Wacht {seconds} seconden voordat je een nieuwe code aanvraagt.",
+        "couldNotSendCode": "De code kon niet worden verzonden. Probeer het opnieuw.",
+        "couldNotVerifyCode": "De code kon niet worden geverifieerd. Controleer de code of vraag een nieuwe aan."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "Authenticeer met een passkey",
@@ -2708,6 +2843,33 @@
         "couldNotAddSms": "Nie udało się dodać kodu przez SMS.",
         "emailNotVerified": "Zweryfikuj adres e-mail przed dodaniem kodów przez e-mail.",
         "phoneNotVerified": "Zweryfikuj numer telefonu przed dodaniem kodów przez SMS."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Dodaj numer telefonu",
+        "description": "Wprowadź numer telefonu, aby otrzymać kod SMS-em.",
+        "selectCountry": "Wybierz kraj",
+        "labels": {
+          "country": "Kraj",
+          "phone": "Numer telefonu"
+        },
+        "required": {
+          "phone": "To pole jest wymagane",
+          "country": "Wybierz kraj lub zacznij numer od +"
+        }
+      },
+      "verify": {
+        "title": "Zweryfikuj numer telefonu",
+        "description": "Wprowadź kod, który wysłaliśmy SMS-em.",
+        "changeNumber": "Zmień numer telefonu"
+      },
+      "errors": {
+        "invalidNumber": "Wprowadź prawidłowy numer telefonu.",
+        "alreadyVerified": "Twój numer telefonu jest już zweryfikowany.",
+        "tooManyRequests": "Odczekaj {seconds} s, zanim poprosisz o kolejny kod.",
+        "couldNotSendCode": "Nie udało się wysłać kodu. Spróbuj ponownie.",
+        "couldNotVerifyCode": "Nie udało się zweryfikować kodu. Sprawdź go lub poproś o nowy."
       }
     },
     "passkey": {
@@ -3196,6 +3358,33 @@
         "phoneNotVerified": "Подтвердите номер телефона, прежде чем добавлять коды по SMS."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Добавьте номер телефона",
+        "description": "Введите номер телефона, чтобы получить код по SMS.",
+        "selectCountry": "Выберите страну",
+        "labels": {
+          "country": "Страна",
+          "phone": "Номер телефона"
+        },
+        "required": {
+          "phone": "Это поле обязательно для заполнения",
+          "country": "Выберите страну или начните номер с +"
+        }
+      },
+      "verify": {
+        "title": "Подтвердите номер телефона",
+        "description": "Введите код, который мы отправили вам по SMS.",
+        "changeNumber": "Изменить номер телефона"
+      },
+      "errors": {
+        "invalidNumber": "Введите действительный номер телефона.",
+        "alreadyVerified": "Ваш номер телефона уже подтверждён.",
+        "tooManyRequests": "Подождите {seconds} с, прежде чем запросить новый код.",
+        "couldNotSendCode": "Не удалось отправить код. Попробуйте ещё раз.",
+        "couldNotVerifyCode": "Не удалось проверить код. Проверьте его или запросите новый."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "Аутентификация с помощью пасскей",
@@ -3680,6 +3869,33 @@
         "couldNotAddSms": "无法添加短信验证码。",
         "emailNotVerified": "添加电子邮件验证码前，请先验证您的电子邮件地址。",
         "phoneNotVerified": "添加短信验证码前，请先验证您的手机号码。"
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "添加手机号码",
+        "description": "输入您的手机号码以通过短信接收验证码。",
+        "selectCountry": "选择国家/地区",
+        "labels": {
+          "country": "国家/地区",
+          "phone": "手机号码"
+        },
+        "required": {
+          "phone": "此字段为必填项",
+          "country": "请选择国家/地区，或以 + 开头输入号码"
+        }
+      },
+      "verify": {
+        "title": "验证手机号码",
+        "description": "输入我们通过短信发送给您的验证码。",
+        "changeNumber": "更改手机号码"
+      },
+      "errors": {
+        "invalidNumber": "请输入有效的手机号码。",
+        "alreadyVerified": "您的手机号码已验证。",
+        "tooManyRequests": "请等待 {seconds} 秒后再请求新的验证码。",
+        "couldNotSendCode": "无法发送验证码，请重试。",
+        "couldNotVerifyCode": "无法验证该验证码。请检查或请求新的验证码。"
       }
     },
     "passkey": {
@@ -4168,6 +4384,33 @@
         "phoneNotVerified": "SMS ile kod eklemeden önce telefon numaranızı doğrulayın."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Telefon numaranızı ekleyin",
+        "description": "SMS ile kod almak için telefon numaranızı girin.",
+        "selectCountry": "Bir ülke seçin",
+        "labels": {
+          "country": "Ülke",
+          "phone": "Telefon numarası"
+        },
+        "required": {
+          "phone": "Bu alan zorunludur",
+          "country": "Bir ülke seçin veya numaraya + ile başlayın"
+        }
+      },
+      "verify": {
+        "title": "Telefon numaranızı doğrulayın",
+        "description": "SMS ile gönderdiğimiz kodu girin.",
+        "changeNumber": "Telefon numarasını değiştir"
+      },
+      "errors": {
+        "invalidNumber": "Geçerli bir telefon numarası girin.",
+        "alreadyVerified": "Telefon numaranız zaten doğrulanmış.",
+        "tooManyRequests": "Yeni bir kod istemeden önce lütfen {seconds} saniye bekleyin.",
+        "couldNotSendCode": "Kod gönderilemedi. Lütfen tekrar deneyin.",
+        "couldNotVerifyCode": "Kod doğrulanamadı. Kodu kontrol edin veya yeni bir kod isteyin."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "Passkey ile kimlik doğrulama",
@@ -4652,6 +4895,33 @@
         "couldNotAddSms": "Не вдалося додати код через SMS.",
         "emailNotVerified": "Підтвердьте електронну адресу, перш ніж додавати коди електронною поштою.",
         "phoneNotVerified": "Підтвердьте номер телефону, перш ніж додавати коди через SMS."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Додайте номер телефону",
+        "description": "Введіть номер телефону, щоб отримати код через SMS.",
+        "selectCountry": "Виберіть країну",
+        "labels": {
+          "country": "Країна",
+          "phone": "Номер телефону"
+        },
+        "required": {
+          "phone": "Це поле обов'язкове",
+          "country": "Виберіть країну або почніть номер з +"
+        }
+      },
+      "verify": {
+        "title": "Підтвердьте номер телефону",
+        "description": "Введіть код, який ми надіслали вам через SMS.",
+        "changeNumber": "Змінити номер телефону"
+      },
+      "errors": {
+        "invalidNumber": "Введіть дійсний номер телефону.",
+        "alreadyVerified": "Ваш номер телефону вже підтверджено.",
+        "tooManyRequests": "Зачекайте {seconds} с, перш ніж запитувати новий код.",
+        "couldNotSendCode": "Не вдалося надіслати код. Спробуйте ще раз.",
+        "couldNotVerifyCode": "Не вдалося перевірити код. Перевірте його або запросіть новий."
       }
     },
     "passkey": {
@@ -5140,6 +5410,33 @@
         "phoneNotVerified": "وثّق رقم هاتفك قبل إضافة الرموز عبر الرسائل القصيرة."
       }
     },
+    "phone": {
+      "set": {
+        "title": "أضف رقم هاتفك",
+        "description": "أدخل رقم هاتفك لتلقي رمز عبر الرسائل القصيرة.",
+        "selectCountry": "اختر بلداً",
+        "labels": {
+          "country": "البلد",
+          "phone": "رقم الهاتف"
+        },
+        "required": {
+          "phone": "هذا الحقل مطلوب",
+          "country": "اختر بلداً أو ابدأ الرقم بعلامة +"
+        }
+      },
+      "verify": {
+        "title": "تحقق من رقم هاتفك",
+        "description": "أدخل الرمز الذي أرسلناه إليك عبر الرسائل القصيرة.",
+        "changeNumber": "تغيير رقم الهاتف"
+      },
+      "errors": {
+        "invalidNumber": "أدخل رقم هاتف صالحاً.",
+        "alreadyVerified": "تم التحقق من رقم هاتفك بالفعل.",
+        "tooManyRequests": "يرجى الانتظار {seconds} ثانية قبل طلب رمز آخر.",
+        "couldNotSendCode": "تعذر إرسال الرمز. يرجى المحاولة مرة أخرى.",
+        "couldNotVerifyCode": "تعذر التحقق من الرمز. تأكد منه أو اطلب رمزاً جديداً."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "المصادقة باستخدام مفتاح مرور",
@@ -5624,6 +5921,33 @@
         "couldNotAddSms": "Az SMS-es kódot nem sikerült hozzáadni.",
         "emailNotVerified": "Ellenőrizd az e-mail-címedet, mielőtt e-mailes kódokat adsz hozzá.",
         "phoneNotVerified": "Ellenőrizd a telefonszámodat, mielőtt SMS-es kódokat adsz hozzá."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Add meg a telefonszámodat",
+        "description": "Add meg a telefonszámodat, hogy SMS-ben kódot kapj.",
+        "selectCountry": "Válassz országot",
+        "labels": {
+          "country": "Ország",
+          "phone": "Telefonszám"
+        },
+        "required": {
+          "phone": "Ez a mező kötelező",
+          "country": "Válassz országot, vagy kezdd a számot + jellel"
+        }
+      },
+      "verify": {
+        "title": "Igazold a telefonszámodat",
+        "description": "Add meg az SMS-ben küldött kódot.",
+        "changeNumber": "Telefonszám módosítása"
+      },
+      "errors": {
+        "invalidNumber": "Adj meg egy érvényes telefonszámot.",
+        "alreadyVerified": "A telefonszámod már igazolva van.",
+        "tooManyRequests": "Várj {seconds} másodpercet, mielőtt újabb kódot kérsz.",
+        "couldNotSendCode": "Nem sikerült elküldeni a kódot. Próbáld újra.",
+        "couldNotVerifyCode": "Nem sikerült ellenőrizni a kódot. Nézd meg újra, vagy kérj újat."
       }
     },
     "passkey": {
@@ -6112,6 +6436,33 @@
         "phoneNotVerified": "Vérifiez votre numéro de téléphone avant d'ajouter des codes par SMS."
       }
     },
+    "phone": {
+      "set": {
+        "title": "Ajoutez votre numéro de téléphone",
+        "description": "Entrez votre numéro de téléphone pour recevoir un code par SMS.",
+        "selectCountry": "Sélectionnez un pays",
+        "labels": {
+          "country": "Pays",
+          "phone": "Numéro de téléphone"
+        },
+        "required": {
+          "phone": "Ce champ est requis",
+          "country": "Sélectionnez un pays ou commencez le numéro par +"
+        }
+      },
+      "verify": {
+        "title": "Vérifiez votre numéro de téléphone",
+        "description": "Entrez le code que nous vous avons envoyé par SMS.",
+        "changeNumber": "Changer de numéro de téléphone"
+      },
+      "errors": {
+        "invalidNumber": "Entrez un numéro de téléphone valide.",
+        "alreadyVerified": "Votre numéro de téléphone est déjà vérifié.",
+        "tooManyRequests": "Veuillez patienter {seconds} secondes avant de demander un autre code.",
+        "couldNotSendCode": "Impossible d'envoyer le code. Veuillez réessayer.",
+        "couldNotVerifyCode": "Impossible de vérifier le code. Contrôlez-le ou demandez-en un nouveau."
+      }
+    },
     "passkey": {
       "verify": {
         "title": "S'authentifier avec une clé d'accès",
@@ -6598,6 +6949,33 @@
         "phoneNotVerified": "SMSによるコードを追加する前に、電話番号を確認してください。"
       }
     },
+    "phone": {
+      "set": {
+        "title": "電話番号を追加",
+        "description": "SMSでコードを受け取るために電話番号を入力してください。",
+        "selectCountry": "国を選択してください",
+        "labels": {
+          "country": "国",
+          "phone": "電話番号"
+        },
+        "required": {
+          "phone": "必須項目です",
+          "country": "国を選択するか、番号を + から入力してください"
+        }
+      },
+      "verify": {
+        "title": "電話番号の確認",
+        "description": "SMSで送信したコードを入力してください。",
+        "changeNumber": "電話番号を変更"
+      },
+      "errors": {
+        "invalidNumber": "有効な電話番号を入力してください。",
+        "alreadyVerified": "電話番号はすでに確認済みです。",
+        "tooManyRequests": "次のコードをリクエストするまで{seconds}秒お待ちください。",
+        "couldNotSendCode": "コードを送信できませんでした。もう一度お試しください。",
+        "couldNotVerifyCode": "コードを確認できませんでした。コードを確認するか、新しいコードをリクエストしてください。"
+      }
+    },
     "passkey": {
       "verify": {
         "title": "パスキーで認証",
@@ -7082,6 +7460,33 @@
         "couldNotAddSms": "Não foi possível adicionar o código por SMS.",
         "emailNotVerified": "Verifique seu endereço de e-mail antes de adicionar códigos por e-mail.",
         "phoneNotVerified": "Verifique seu número de telefone antes de adicionar códigos por SMS."
+      }
+    },
+    "phone": {
+      "set": {
+        "title": "Adicione seu número de telefone",
+        "description": "Insira seu número de telefone para receber um código via SMS.",
+        "selectCountry": "Selecione um país",
+        "labels": {
+          "country": "País",
+          "phone": "Número de telefone"
+        },
+        "required": {
+          "phone": "Este campo é obrigatório",
+          "country": "Selecione um país ou comece o número com +"
+        }
+      },
+      "verify": {
+        "title": "Verifique seu número de telefone",
+        "description": "Insira o código que enviamos por SMS.",
+        "changeNumber": "Alterar número de telefone"
+      },
+      "errors": {
+        "invalidNumber": "Insira um número de telefone válido.",
+        "alreadyVerified": "Seu número de telefone já foi verificado.",
+        "tooManyRequests": "Aguarde {seconds} segundos antes de solicitar outro código.",
+        "couldNotSendCode": "Não foi possível enviar o código. Tente novamente.",
+        "couldNotVerifyCode": "Não foi possível verificar o código. Confira-o ou solicite um novo."
       }
     },
     "passkey": {

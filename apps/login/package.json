@@ -48,6 +48,7 @@
     "clsx": "^2.1.1",
     "copy-to-clipboard": "^3.3.3",
     "escape-html": "^1.0.3",
+    "libphonenumber-js": "^1.13.10",
     "lru-cache": "^11.3.6",
     "lucide-react": "^0.577.0",
     "moment": "^2.31.0",

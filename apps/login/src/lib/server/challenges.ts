@@ -48,7 +48,8 @@ export function sanitizeChallenges(challenges?: RequestChallenges): RequestChall
 const DEFAULT_OTP_SMS_RESEND_COOLDOWN_SECONDS = 30;
 
 /**
- * Minimum number of seconds between two OTP SMS challenges on the same session.
+ * Minimum number of seconds between two OTP SMS challenges on the same session, and between two
+ * phone verification codes. The two are counted separately.
  *
  * Every OTP SMS challenge makes Zitadel send a text message. Without a cooldown a user (or a script)
  * can hit "resend" in a loop and flood the user's phone with codes.
@@ -67,11 +68,11 @@ export function getOTPSMSResendCooldownSeconds(): number {
 /**
  * Returns how many seconds are left until another OTP SMS may be sent, or 0 if one may be sent now.
  *
- * @param otpSmsSentTs the `otpSmsSentTs` (ms since epoch) of the session cookie entry
+ * @param sentTs the `otpSmsSentTs` or `phoneCodeSentTs` (ms since epoch) of the session cookie entry
  */
-export function getOTPSMSRetryAfterSeconds(otpSmsSentTs: string | undefined, now: number = Date.now()): number {
-  const sentAt = Number(otpSmsSentTs);
-  if (!otpSmsSentTs || !Number.isFinite(sentAt)) {
+export function getOTPSMSRetryAfterSeconds(sentTs: string | undefined, now: number = Date.now()): number {
+  const sentAt = Number(sentTs);
+  if (!sentTs || !Number.isFinite(sentAt)) {
     return 0;
   }
 

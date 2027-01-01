@@ -280,6 +280,33 @@
       "phoneNotVerified": "Verifieer je telefoonnummer voordat je codes via sms toevoegt."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Voeg je telefoonnummer toe",
+      "description": "Voer je telefoonnummer in om een code via sms te ontvangen.",
+      "selectCountry": "Selecteer een land",
+      "labels": {
+        "country": "Land",
+        "phone": "Telefoonnummer"
+      },
+      "required": {
+        "phone": "Dit veld is verplicht",
+        "country": "Selecteer een land of begin het nummer met +"
+      }
+    },
+    "verify": {
+      "title": "Verifieer je telefoonnummer",
+      "description": "Voer de code in die we je via sms hebben gestuurd.",
+      "changeNumber": "Telefoonnummer wijzigen"
+    },
+    "errors": {
+      "invalidNumber": "Voer een geldig telefoonnummer in.",
+      "alreadyVerified": "Je telefoonnummer is al geverifieerd.",
+      "tooManyRequests": "Wacht {seconds} seconden voordat je een nieuwe code aanvraagt.",
+      "couldNotSendCode": "De code kon niet worden verzonden. Probeer het opnieuw.",
+      "couldNotVerifyCode": "De code kon niet worden geverifieerd. Controleer de code of vraag een nieuwe aan."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "Authenticeer met een passkey",

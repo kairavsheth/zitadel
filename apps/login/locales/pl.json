@@ -280,6 +280,33 @@
       "phoneNotVerified": "Zweryfikuj numer telefonu przed dodaniem kodów przez SMS."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Dodaj numer telefonu",
+      "description": "Wprowadź numer telefonu, aby otrzymać kod SMS-em.",
+      "selectCountry": "Wybierz kraj",
+      "labels": {
+        "country": "Kraj",
+        "phone": "Numer telefonu"
+      },
+      "required": {
+        "phone": "To pole jest wymagane",
+        "country": "Wybierz kraj lub zacznij numer od +"
+      }
+    },
+    "verify": {
+      "title": "Zweryfikuj numer telefonu",
+      "description": "Wprowadź kod, który wysłaliśmy SMS-em.",
+      "changeNumber": "Zmień numer telefonu"
+    },
+    "errors": {
+      "invalidNumber": "Wprowadź prawidłowy numer telefonu.",
+      "alreadyVerified": "Twój numer telefonu jest już zweryfikowany.",
+      "tooManyRequests": "Odczekaj {seconds} s, zanim poprosisz o kolejny kod.",
+      "couldNotSendCode": "Nie udało się wysłać kodu. Spróbuj ponownie.",
+      "couldNotVerifyCode": "Nie udało się zweryfikować kodu. Sprawdź go lub poproś o nowy."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "Uwierzytelnij się za pomocą klucza dostępu",

@@ -1200,6 +1200,26 @@ export async function resendEmailCode({
   return userService.resendEmailCode(request, {});
 }
 
+export async function verifyPhone({
+  serviceConfig,
+  userId,
+  verificationCode,
+}: WithServiceConfig<{
+  userId: string;
+  verificationCode: string;
+}>) {
+  const userService: Client<typeof UserService> = await createServiceForHost(UserService, serviceConfig);
+
+  return userService.verifyPhone({ userId, verificationCode }, {});
+}
+
+// the code is always sent by SMS, never returned to the caller
+export async function resendPhoneCode({ serviceConfig, userId }: WithServiceConfig<{ userId: string }>) {
+  const userService: Client<typeof UserService> = await createServiceForHost(UserService, serviceConfig);
+
+  return userService.resendPhoneCode({ userId, verification: { case: "sendCode", value: {} } }, {});
+}
+
 export async function retrieveIDPIntent({
   serviceConfig,
   id,

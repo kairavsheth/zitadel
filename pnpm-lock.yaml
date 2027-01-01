@@ -241,6 +241,9 @@ importers:
       escape-html:
         specifier: ^1.0.3
         version: 1.0.3
+      libphonenumber-js:
+        specifier: ^1.13.10
+        version: 1.13.10
       lru-cache:
         specifier: ^11.3.6
         version: 11.5.2

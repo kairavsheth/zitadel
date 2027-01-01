@@ -280,6 +280,33 @@
       "phoneNotVerified": "SMS ile kod eklemeden önce telefon numaranızı doğrulayın."
     }
   },
+  "phone": {
+    "set": {
+      "title": "Telefon numaranızı ekleyin",
+      "description": "SMS ile kod almak için telefon numaranızı girin.",
+      "selectCountry": "Bir ülke seçin",
+      "labels": {
+        "country": "Ülke",
+        "phone": "Telefon numarası"
+      },
+      "required": {
+        "phone": "Bu alan zorunludur",
+        "country": "Bir ülke seçin veya numaraya + ile başlayın"
+      }
+    },
+    "verify": {
+      "title": "Telefon numaranızı doğrulayın",
+      "description": "SMS ile gönderdiğimiz kodu girin.",
+      "changeNumber": "Telefon numarasını değiştir"
+    },
+    "errors": {
+      "invalidNumber": "Geçerli bir telefon numarası girin.",
+      "alreadyVerified": "Telefon numaranız zaten doğrulanmış.",
+      "tooManyRequests": "Yeni bir kod istemeden önce lütfen {seconds} saniye bekleyin.",
+      "couldNotSendCode": "Kod gönderilemedi. Lütfen tekrar deneyin.",
+      "couldNotVerifyCode": "Kod doğrulanamadı. Kodu kontrol edin veya yeni bir kod isteyin."
+    }
+  },
   "passkey": {
     "verify": {
       "title": "Passkey ile kimlik doğrulama",

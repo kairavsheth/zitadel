@@ -280,6 +280,33 @@
       "phoneNotVerified": "添加短信验证码前，请先验证您的手机号码。"
     }
   },
+  "phone": {
+    "set": {
+      "title": "添加手机号码",
+      "description": "输入您的手机号码以通过短信接收验证码。",
+      "selectCountry": "选择国家/地区",
+      "labels": {
+        "country": "国家/地区",
+        "phone": "手机号码"
+      },
+      "required": {
+        "phone": "此字段为必填项",
+        "country": "请选择国家/地区，或以 + 开头输入号码"
+      }
+    },
+    "verify": {
+      "title": "验证手机号码",
+      "description": "输入我们通过短信发送给您的验证码。",
+      "changeNumber": "更改手机号码"
+    },
+    "errors": {
+      "invalidNumber": "请输入有效的手机号码。",
+      "alreadyVerified": "您的手机号码已验证。",
+      "tooManyRequests": "请等待 {seconds} 秒后再请求新的验证码。",
+      "couldNotSendCode": "无法发送验证码，请重试。",
+      "couldNotVerifyCode": "无法验证该验证码。请检查或请求新的验证码。"
+    }
+  },
   "passkey": {
     "verify": {
       "title": "使用密钥认证",
