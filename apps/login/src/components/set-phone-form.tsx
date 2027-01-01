@@ -4,6 +4,7 @@ import { setPhone } from "@/lib/actions/phone";
 import { handleServerActionResponse } from "@/lib/client-utils";
 import { useSettledAction } from "@/lib/settled-action";
 import { getComponentRoundness } from "@/lib/theme";
+import { ChevronDownIcon } from "@heroicons/react/24/outline";
 import { clsx } from "clsx";
 import { useTranslations } from "next-intl";
 import { useRouter } from "next/navigation";
@@ -75,23 +76,27 @@ export function SetPhoneForm({
       <div className="flex flex-col space-y-2">
         <label className="text-12px text-input-light-label dark:text-input-dark-label relative flex flex-col">
           <span className="mb-1 leading-3">{t("set.labels.country")}</span>
-          <select
-            className={clsx(
-              "bg-input-light-background dark:bg-input-dark-background mb-[2px] h-[40px] p-[7px] pr-10 text-base text-black transition-colors duration-300 dark:text-white",
-              "border-input-light-border dark:border-input-dark-border focus:border-primary-light-500 focus:dark:border-primary-dark-500 border hover:border-black focus:ring-0 focus:outline-none hover:dark:border-white",
-              getComponentRoundness("input"),
-            )}
-            autoComplete="tel-country-code"
-            {...register("country", { deps: ["phone"] })}
-            data-testid="country-select"
-          >
-            <option value="">{t("set.selectCountry")}</option>
-            {countries.map(({ code, name, callingCode }) => (
-              <option key={code} value={code}>
-                {name} (+{callingCode})
-              </option>
-            ))}
-          </select>
+          <span className="relative">
+            <select
+              className={clsx(
+                "bg-input-light-background dark:bg-input-dark-background mb-[2px] h-[40px] w-full appearance-none bg-none p-[7px] pr-10 text-base text-black transition-colors duration-300 dark:text-white",
+                "border-input-light-border dark:border-input-dark-border focus:border-primary-light-500 focus:dark:border-primary-dark-500 border hover:border-black focus:ring-0 focus:outline-none hover:dark:border-white",
+                getComponentRoundness("input"),
+              )}
+              autoComplete="tel-country-code"
+              {...register("country", { deps: ["phone"] })}
+              data-testid="country-select"
+            >
+              <option value="">{t("set.selectCountry")}</option>
+              {countries.map(({ code, name, callingCode }) => (
+                <option key={code} value={code}>
+                  {name} (+{callingCode})
+                </option>
+              ))}
+            </select>
+            {/* the arrow of the forms plugin is a data: image, which the Content-Security-Policy blocks */}
+            <ChevronDownIcon className="pointer-events-none absolute top-[12px] right-3 h-4 w-4 text-gray-500" />
+          </span>
         </label>
 
         <TextInput
