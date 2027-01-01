@@ -6,6 +6,8 @@ import { totp } from "./zitadel";
 
 export async function startLogin(page: Page) {
   await page.goto(`./loginname`);
+  // text typed before the form is hydrated gets lost
+  await page.waitForLoadState("networkidle");
 }
 
 export async function loginWithPassword(page: Page, username: string, pw: string) {

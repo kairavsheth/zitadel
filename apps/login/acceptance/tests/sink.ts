@@ -17,9 +17,9 @@ const awaitNotification = new Gaxios({
 export async function getOtpFromSink(recipient: string): Promise<any> {
   return awaitNotification.request({ data: { recipient } }).then((response) => {
     expectSuccess(response);
-    const otp = response?.data?.args?.otp;
+    const otp = response?.data?.args?.oTP;
     if (!otp) {
-      throw new Error(`Response does not contain an otp property: ${JSON.stringify(response.data, null, 2)}`);
+      throw new Error(`Response does not contain an oTP property: ${JSON.stringify(response.data, null, 2)}`);
     }
     return otp;
   });

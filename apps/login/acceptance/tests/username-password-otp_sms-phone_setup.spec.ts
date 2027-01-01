@@ -14,7 +14,7 @@ import {
   phoneVerifyScreenExpect,
   smsSetupScreenExpect,
 } from "./phone-screen";
-import { registerPasswordScreen, registerUserScreenPassword } from "./register-screen";
+import { registerPasswordScreen, registerUserScreen } from "./register-screen";
 import { getCodeFromSink } from "./sink";
 import { PasswordUser } from "./user";
 import { addOrganizationWithForcedMFA, removeOrganization } from "./zitadel";
@@ -105,7 +105,9 @@ test("forced OTP SMS setup after registration", async ({ organization, phone, pa
   const lastName = faker.person.lastName();
 
   await page.goto(`./register?organization=${organization}`);
-  await registerUserScreenPassword(page, firstName, lastName, email);
+  // text typed before the form is hydrated gets lost
+  await page.waitForLoadState("networkidle");
+  await registerUserScreen(page, firstName, lastName, email);
   await page.getByTestId("submit-button").click();
   await registerPasswordScreen(page, "Password1!", "Password1!");
   await page.getByTestId("submit-button").click();
@@ -161,5 +163,22 @@ test("forced OTP SMS setup with unverified phone, prefilled number", async ({ us
   await page.getByTestId("submit-button").click();
   await phoneVerifyScreenExpect(page);
   await verifyPhoneFromSink(page, phone.e164);
+  await smsSetupScreenExpect(page);
+});
+
+test("forced OTP SMS setup, back after phone verification", async ({ user, phone, page }) => {
+  // User verifies the phone number and goes back
+  // User enters the same code again
+  // User continues with the setup of OTP SMS instead of seeing an error
+  await loginWithPassword(page, user.getUsername(), user.getPassword());
+  await phoneScreenExpect(page);
+  await setPhone(page, phone.national, "CH");
+  await phoneVerifyScreenExpect(page);
+  const c = await getCodeFromSink(phone.e164);
+  await code(page, c);
+  await smsSetupScreenExpect(page);
+  await page.goBack();
+  await phoneVerifyScreenExpect(page);
+  await code(page, c);
   await smsSetupScreenExpect(page);
 });

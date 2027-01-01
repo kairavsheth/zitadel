@@ -26,6 +26,6 @@ export async function setupSmsOTPFromSink(page: Page, phone: string) {
   let otp = "";
   await expect(async () => {
     otp = await getOtpFromSink(phone);
-  }).toPass();
+  }).toPass({ timeout: 10_000 });
   await code(page, otp);
 }
